@@ -77,8 +77,6 @@ uv add --dev pytest-casebook
 
 Installing it is enough: pytest loads it automatically, so no configuration is needed.
 
-On Python 3.15, PyYAML is built from source until it ships 3.15 wheels. If that fails on Windows without a C compiler, install with the environment variable `PYYAML_FORCE_LIBYAML=0` (PyYAML without the C extension).
-
 The only dependencies are pytest, PyYAML and pluggy (which pytest needs anyway). Testing HTTP APIs needs no extra HTTP library either (requests are sent with your framework's test client, e.g. FastAPI's or Flask's).
 
 ## Getting started: you only write one YAML file

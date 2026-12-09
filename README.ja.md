@@ -91,9 +91,6 @@ uv add --dev pytest-casebook
 
 インストールすると pytest が自動で読み込むので、設定は要りません。
 
-Python 3.15 では、PyYAML に 3.15 用の wheel がまだないため、インストールのときに PyYAML がソースからビルドされます。\
-C コンパイラのない Windows で失敗するときは、環境変数 `PYYAML_FORCE_LIBYAML=0` を付けて入れてください（C 拡張を使わない PyYAML になります）。
-
 依存は pytest・PyYAML・pluggy（pytest にも含まれる）だけです。\
 HTTP の API を確かめるときも、HTTP のライブラリを追加で入れる必要はありません（リクエストは、FastAPI や Flask などフレームワークのテスト用クライアントで送ります）。
 

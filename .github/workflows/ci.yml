@@ -37,9 +37,6 @@ concurrency:
 env:
   UV_VERSION: "0.13.4"
   PYTHONIOENCODING: utf-8
-  # PyYAML has no wheel for Python 3.15 yet; build it without the C extension
-  # PyYAML に 3.15 の wheel がまだないので、C 拡張なしで作る
-  PYYAML_FORCE_LIBYAML: "0"
 
 jobs:
   changes:
