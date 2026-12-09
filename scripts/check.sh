@@ -23,9 +23,6 @@ VENVS="${CASEBOOK_VENVS:-.venvs}"
 OUT="reports/check"
 SUMMARY="$OUT/summary.txt"
 export PYTHONIOENCODING=utf-8
-# PyYAML に wheel のない Python（今は 3.15）では、ソースから作る。C コンパイラのない
-# Windows でも作れるよう、C 拡張（libyaml）を使わない純粋な Python の版にする
-export PYYAML_FORCE_LIBYAML="${PYYAML_FORCE_LIBYAML:-0}"
 
 rm -rf "$OUT"
 mkdir -p "$OUT"
