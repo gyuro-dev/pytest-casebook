@@ -1,4 +1,4 @@
 # 版を固定して、いつ作っても同じイメージにする
-fastapi==0.165.0
-uvicorn==0.54.0
-psycopg[binary]==3.3.9
+fastapi==0.168.4
+uvicorn==0.58.0
+psycopg[binary]==3.3.11
